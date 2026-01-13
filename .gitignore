@@ -1,0 +1,6 @@
+__pycache__/
+venv/
+dataset/augmented_ids/
+dataset/segmented_cards/
+.env
+*.pyc
