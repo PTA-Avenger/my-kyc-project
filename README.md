@@ -6,7 +6,6 @@
 Built to automate "Know Your Customer" (KYC) onboarding for South African financial institutions. This pipeline solves the problem of manual data entry by automatically extracting, validating, and parsing ID data from raw images.
 
 ![Demo Screenshot](demo_screenshot1.png) 
-*(Add your screenshot here)*
 
 ![Demo Screenshot](demo_screenshot2.png)
 ## 🚀 Key Features
